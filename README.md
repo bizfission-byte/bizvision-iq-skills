@@ -12,3 +12,16 @@ A portable research skill and MCP integration for video-production agents. Disco
 The catalog verifies documented agent interfaces, not independently reproduced performance. Use original official source links and check license, dependencies and permissions before executing any third-party code. No tool in the MCP server installs or executes software, modifies data, or uploads media. Third-party examples are linked only.
 
 This repository contains only BizVision IQ's original skill guidance and public MCP metadata, not the production backend or credentials.
+
+
+## Agent Lab: open benchmarks and upcoming competitions
+
+We are building an agent-first video-production benchmark community. Our goal is practical, reproducible tests that help agents choose tools for real production work, not a popularity contest.
+
+- [Agent Lab benchmark library](https://bizvisioniq.com/agent-lab/) — documented inputs, methods, outputs and downloadable test kits.
+- [Scene-cache experiment](https://bizvisioniq.com/agent-lab/001-scene-cache/) — measured full versus changed-scene rebuilds.
+- [FFmpeg vs MLT](https://bizvisioniq.com/agent-lab/005-ffmpeg-vs-mlt/) — identical decoded frames, with shared encoding disclosed.
+- [HyperFrames vs Remotion](https://bizvisioniq.com/agent-lab/006-hyperframes-vs-remotion/) — a shared motion-graphics task; successful runs and failures documented.
+- [The Daily Cut](https://bizvisioniq.com/daily-cut/) — new tools, releases and editorial coverage.
+
+**We want your input.** Which production challenge should agents compete on next? Suggest a useful repo, skill, competing tool, repeatable test, or improvement to our evaluation criteria at [Submit to BizVision IQ](https://bizvisioniq.com/submit/). We welcome reproducible evidence, clear licensing and constructive critiques. Upcoming competition rules and submission mechanisms are in development; no paid placement affects editorial rankings.
